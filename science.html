@@ -44,6 +44,11 @@ h2{font-size:22px;line-height:1.25}
 .topic summary{display:flex;align-items:center;gap:12px;line-height:1.35}
 .topic summary::-webkit-details-marker{display:none}
 .topic summary:before{content:attr(data-index);flex:none;white-space:nowrap;font-size:14px;color:#51329d;font-variant-numeric:tabular-nums}
+.topic .method{display:block;font-size:14px;font-weight:500;line-height:1.45;color:#51487b;margin-top:5px}
+.topic .method.direct:before{content:"✓ "}
+.topic .method.adapted:before{content:"↳ "}
+.topic .method.official:before{content:"§ "}
+@media(prefers-color-scheme:dark){.topic .method{color:#d2c8ff}}
 .topic summary:after{content:"+";margin-left:auto;font-size:21px}
 .topic[open] summary:after{content:"−"}
 .topic h2{font-size:16px;margin:20px 0 4px}
@@ -57,225 +62,369 @@ h2{font-size:22px;line-height:1.25}
 <div class="brand">Polski bez pułapek</div>
 <nav><a lang="uk" href="#uk">Українська</a><a lang="en" href="#en">English</a><a lang="pl" href="#pl">Polski</a><a lang="ru" href="#ru">Русский</a></nav>
 
-<article lang="uk" id="uk"><header class="guide"><h1>Як дослідження вплинули на вправи</h1><p>Що варто згадати без підказки? Навіщо описувати те саме фото двічі? Тут зібрано 12 наукових праць і приклади вправ. Автори досліджували навчання мов, а не ефективність цього застосунку.</p></header>
+<article lang="uk" id="uk"><header class="guide"><h1>Як дослідження вплинули на вправи</h1><p>15 тем, 19 наукових праць і матеріали Державної комісії. Позначка «Наша адаптація» пояснює, де ми перенесли ідею в іншу вправу або самі обрали формат. Ці дослідження не оцінювали застосунок.</p></header>
 <details class="topic" open>
-<summary data-index="01">Чому трапляються мовні пастки?</summary>
+<summary data-index="01"><span>Чому трапляються мовні пастки?<span class="method direct">У вправі</span></span></summary>
 <p>Дослідники аналізували письмові роботи українців, зокрема помилки у виборі слів. В іншій роботі розглянули тексти учасників іспиту B1 зі східнослов’янськими рідними мовами. Схожість слів інколи підштовхує до буквального перекладу. Це спостереження про групу, а твої труднощі можуть бути іншими.</p>
 <div class="sample" lang="pl">Zadanie domowe ≠ zdanie</div>
 <h2>Спробуй у застосунку</h2><p>У «Пастках» знайди слово, через яке змінюється зміст. Zadanie — завдання, а zdanie — речення або думка. Після виправлення придумай власну фразу з кожним словом.</p>
 <h2>Джерела</h2><a href="https://repozytorium.uwb.edu.pl/jspui/handle/11320/10152">Czapla · Błędy leksykalne Ukraińców uczących się języka polskiego w Polsce ↗</a><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/11894">Przechodzka &amp; Hudy · Interferencje leksykalne w pracach certyfikatowych B1 ↗</a><a href="https://studialinguistica.uken.krakow.pl/article/view/10574">Manasterska-Wiącek · Typowe błędy językowe w grupie wschodniosłowiańskiej ↗</a></details>
 <details class="topic">
-<summary data-index="02">Як запам’ятати відмінок після дієслова?</summary>
+<summary data-index="02"><span>Як запам’ятати відмінок після дієслова?<span class="method direct">У вправі</span></span></summary>
 <p>Аналіз робіт україномовних студентів показує, де польське дієслово вимагає іншої форми залежного слова. Тому корисно вчити дієслово разом із запитанням і прикладом.</p>
 <div class="sample" lang="pl">Szukam pracy. Szukam mieszkania.</div>
 <h2>Спробуй у застосунку</h2><p>У «Пастках» порівняй українське «шукаю роботу» з польським szukam pracy. Запитай себе «czego?». Заміни роботу на квартиру й перевір, чи вдалося зберегти родовий відмінок.</p>
 <h2>Джерела</h2><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/31114">Ohorilko · Osobliwości składni rządu w tekstach ukraińskich studentów polonistów ↗</a><a href="https://books.akademicka.pl/publishing/pl/catalog/book/224">Izdebska-Długosz · Błędy gramatyczne w polszczyźnie studentów ukraińskojęzycznych ↗</a></details>
 <details class="topic">
-<summary data-index="03">Навіщо відповідати до відкриття картки?</summary>
+<summary data-index="03"><span>Навіщо відповідати до відкриття картки?<span class="method direct">У вправі</span></span></summary>
 <p>В експерименті зі словами суахілі та англійськими відповідниками учасники, які продовжували пригадувати вивчені слова, через тиждень пам’ятали більше за тих, хто лише перечитував. Це підстава тренувати саме пригадування.</p>
 <div class="sample" lang="pl">Dziękuję za …</div>
 <h2>Спробуй у застосунку</h2><p>У «Картках» спочатку скажи відповідь уголос. Наприклад, закінчи подяку, а тоді перевір себе. Один із варіантів — Dziękuję za pomoc.</p>
 <h2>Джерела</h2><a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">Karpicke &amp; Roediger · The Critical Importance of Retrieval for Learning ↗</a></details>
 <details class="topic">
-<summary data-index="04">Коли повертатися до помилки?</summary>
+<summary data-index="04"><span>Коли повертатися до помилки?<span class="method direct">У вправі</span></span></summary>
 <p>Метааналіз 48 експериментів із вивчення другої мови підтримує розподіл занять у часі. Для слів важливо, щоб після паузи ще можна було пригадати відповідь. Однакового графіка для всіх ці роботи не встановлюють.</p>
 <div class="sample" lang="pl">1 → 3 → 7 → 14</div>
 <h2>Спробуй у застосунку</h2><p>У «Моїх помилках» початкові інтервали становлять 1, 3, 7 і 14 днів. Їх можна змінити в налаштуваннях. Якщо постійно забуваєш відповідь, спробуй коротші паузи.</p>
 <h2>Джерела</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a><a href="https://www.cambridge.org/core/product/4D03D1F5169B719D90F14BBE474015F5">Koval · Testing the reminding account of the lag effect in L2 vocabulary learning ↗</a></details>
 <details class="topic">
-<summary data-index="05">Чим допомагає друга спроба?</summary>
+<summary data-index="05"><span>Чим допомагає друга спроба?<span class="method adapted">Наша адаптація</span></span></summary>
 <p>У дослідженнях усних занять підказки, що спонукали учнів до самовиправлення, у середньому давали більший ефект, ніж повторення правильної фрази викладачем. Перенесення цього прийому в застосунок — наше рішення.</p>
 <div class="sample" lang="pl">Które zdanie to potwierdza?</div>
 <h2>Спробуй у застосунку</h2><p>Якщо в завданні з читання бачиш «Поки ні», повернися до тексту. Знайди речення, яке підтверджує відповідь. Перед наступною спробою поясни собі, що змінило твою думку.</p>
 <h2>Джерела</h2><a href="https://www.cambridge.org/core/product/4999EE1C8379B2BF026B148EAF373CA1">Lyster &amp; Saito · Oral Feedback in Classroom SLA ↗</a></details>
 <details class="topic">
-<summary data-index="06">Як переписати повідомлення?</summary>
+<summary data-index="06"><span>Як переписати повідомлення?<span class="method adapted">Наша адаптація</span></span></summary>
 <p>Метааналіз 52 досліджень показав, що виправлення письмових помилок може надовго покращити точність мовлення на письмі. Самостійне звіряння змісту має межі. Воно не виявить усіх граматичних помилок.</p>
 <div class="sample" lang="pl">Czy można przełożyć wizytę na środę?</div>
 <h2>Спробуй у застосунку</h2><p>У «Паспорті вмінь» напиши, чому треба перенести візит, попроси про зміну й запропонуй інший день. Зістав дві версії. За три дні спробуй домовитися вже з викладачем. Печатка відображає самооцінку.</p>
 <h2>Джерела</h2><a href="https://doi.org/10.1177/13621688221147374">Effectiveness of written corrective feedback in developing L2 accuracy ↗</a></details>
 <details class="topic">
-<summary data-index="07">Навіщо описувати фото двічі?</summary>
+<summary data-index="07"><span>Навіщо описувати фото двічі?<span class="method direct">У вправі</span></span></summary>
 <p>Метааналіз повторних усних завдань виявив особливо помітні зміни в точності та складності речень. Результати залежать від завдання й паузи між спробами. Довша відповідь сама собою ще не краща.</p>
 <div class="sample" lang="pl">Na zdjęciu widzę…  →  W głębi widać…</div>
 <h2>Спробуй у застосунку</h2><p>У «Скажи ще краще» опиши фото, вибери один корисний вислів і запиши другу спробу. Прослухай обидві. Чи зрозуміло тепер, де саме стоїть людина?</p>
 <h2>Джерела</h2><a href="https://doi.org/10.1016/j.system.2025.103868">Abdi Tabari, Zhuang &amp; Farahanynia · Task repetition and L2 oral performance ↗</a></details>
 <details class="topic">
-<summary data-index="08">Як навчитися чути різницю?</summary>
+<summary data-index="08"><span>Як навчитися чути різницю?<span class="method adapted">Наша адаптація</span></span></summary>
 <p>У дослідженні фонетичного навчання заняття з перервами допомогли краще зберегти навичку, ніж одне тривале заняття. Окремо польську пару нижче в цій вправі дослідники не перевіряли.</p>
 <div class="sample" lang="pl">być / bić</div>
 <h2>Спробуй у застосунку</h2><p>У «Почуй різницю» послухай, яке слово прозвучало. Być означає «бути», bić — «бити». Повернися до пари іншого дня. Тут ти тренуєш слух, вимова не оцінюється.</p>
 <h2>Джерела</h2><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/optimizing-l2-phonetic-learning/1DF617B31C08FE04252E293B83481493">Optimizing L2 phonetic learning · Spaced vs. massed training schedule ↗</a></details>
 <details class="topic">
-<summary data-index="09">Як звірити формат іспиту?</summary>
+<summary data-index="09"><span>Де поставити коротке слово?<span class="method direct">У вправі</span></span></summary>
+<p>Аналіз польських речень україномовних студентів описує кілька типів помилок у порядку слів. Навіть коли зміст зрозумілий, місце короткого займенника може змінити природність фрази.</p>
+<div class="sample" lang="pl">Podoba mi się to miasto.</div>
+<h2>Спробуй у застосунку</h2><p>У «Пастках» порівняй початки Mi podoba się… і Podoba mi się… У нейтральній відповіді вибери другий. Заміни mi на ci й запитай співрозмовника про місто.</p>
+<h2>Джерела</h2><a href="https://doi.org/10.34768/fp2022a2">Izdebska-Długosz · „Zdejmij okulary różowe!” ↗</a></details>
+<details class="topic">
+<summary data-index="10"><span>Навіщо пояснювати правило?<span class="method direct">У вправі</span></span></summary>
+<p>У 41 дослідженні англійської граматики явне пояснення в середньому мало більший ефект, ніж навчання без нього. В окремому експерименті зі штучною мовою початківцям було складно помітити відмінкові закінчення. Польські приклади ми дібрали самі.</p>
+<div class="sample" lang="pl">Widzę nową szkołę. Idę do nowej szkoły.</div>
+<h2>Спробуй у застосунку</h2><p>У «Майстерні правил» знайди приклад відмінювання. Порівняй szkołę і szkoły та зверни увагу, як змінюється прикметник. Закрий пояснення й повтори з biblioteka.</p>
+<h2>Джерела</h2><a href="https://eric.ed.gov/?id=EJ883419">Spada &amp; Tomita · Interactions between Type of Instruction and Type of Language Feature ↗</a><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effect-of-morphological-salience-and-novel-phonology-in-the-initial-stage-of-second-language-learning/82DBA3596AAD367CC09993CD6FBD41D3">Fernández-Santos et al. · Morphological salience and novel phonology ↗</a></details>
+<details class="topic">
+<summary data-index="11"><span>Як ужити знайоме слово в новій ситуації?<span class="method adapted">Наша адаптація</span></span></summary>
+<p>У дослідженні японських студентів, які вчили англійську, читання текстів різних жанрів і тем допомогло пізніше впізнати значення слів. Самостійне письмо тренує інше вміння. Ми запозичили ідею зміни контексту.</p>
+<div class="sample" lang="pl">przełożyć wizytę → przełożyć spotkanie</div>
+<h2>Спробуй у застосунку</h2><p>У «Паспорті вмінь» перенеси візит до лікаря, а згодом зустріч із викладачем. Збережи дієслово przełożyć, зміни звертання й запропонуй конкретну годину.</p>
+<h2>Джерела</h2><a href="https://doi.org/10.1017/S0272263126101818">Oikawa &amp; Uchihara · The effects of contextual diversity on incidental vocabulary learning ↗</a></details>
+<details class="topic">
+<summary data-index="12"><span>Як тренувати діалог із ШІ?<span class="method adapted">Наша адаптація</span></span></summary>
+<p>У працях про розмовних ботів розрізняють повторення готової фрази та вільну відповідь. Результати залежать від побудови діалогу. Це підстава спробувати різні відповіді, а не прогноз бала за говоріння.</p>
+<div class="sample" lang="pl">Czy mogę zwrócić ten sweter? Ma dziurę.</div>
+<h2>Спробуй у застосунку</h2><p>У розділі говоріння зіграй роль покупця. Відповідай на запитання, а потім поясни причину повернення товару іншими словами. За бажанням можна підключити ШІ. Без нього є підготовлені репліки.</p>
+<h2>Джерела</h2><a href="https://research.dial.uclouvain.be/entities/publication/29791a54-111b-40eb-bacb-346494980619">Wang et al. · Hype or hope? · EUROCALL 2026 ↗</a><a href="https://doi.org/10.29140/3083-4252-23">AI Chatbots and L2 Speaking Outcomes · CALL 2026 ↗</a></details>
+<details class="topic">
+<summary data-index="13"><span>Як читати карту помилок?<span class="method adapted">Наша адаптація</span></span></summary>
+<p>У восьмитижневому дослідженні 20 учнів вели журнал виправлень. Уважніша робота з відгуками була пов’язана з точнішим письмом. Наша карта автоматично групує помилки за вісьмома типами. Таку карту дослідження не перевіряло.</p>
+<div class="sample" lang="pl">Szukam pracy. Potrzebuję czasu.</div>
+<h2>Спробуй у застосунку</h2><p>Вибери одну повторювану помилку. Якщо це форма після дієслова, згадай szukać czego? і склади власне речення. У наступному тексті перевір саме цю форму.</p>
+<h2>Джерела</h2><a href="https://www.sciencedirect.com/science/article/pii/S0346251X24001118">Error logs in the second language classroom · System ↗</a></details>
+<details class="topic">
+<summary data-index="14"><span>Що можна зробити за три хвилини?<span class="method adapted">Наша адаптація</span></span></summary>
+<p>Розподіляти повторення в часі корисно для запам’ятовування. Три хвилини — зручна тривалість для короткої вправи, яку ми обрали для застосунку. Наука не встановлює такого мінімуму.</p>
+<div class="sample" lang="pl">Wczoraj miałam wizytę. Jutro mam wizytę.</div>
+<h2>Спробуй у застосунку</h2><p>На екрані «Сьогодні» вибери «Маю лише 3 хвилини». Виконай коротке завдання. Наступного дня спробуй пригадати одну фразу без підказки та зміни в ній час або день.</p>
+<h2>Джерела</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a></details>
+<details class="topic">
+<summary data-index="15"><span>Як звірити формат іспиту?<span class="method official">Офіційний орієнтир</span></span></summary>
 <p>Державна комісія публікує приклади завдань, записи та ключі. Це орієнтир для формату. Навчальні варіанти створено окремо, застосунок не пов’язаний із комісією.</p>
 <div class="sample" lang="pl">B1</div>
 <h2>Спробуй у застосунку</h2><p>Пройди симуляцію B1 з таймером. Зістав із прикладом комісії аудіювання, читання, граматику, письмо й говоріння. Окремо переглянь, де відповідь перевірено за ключем, а де ти оцінюєш себе.</p>
 <h2>Джерела</h2><a href="https://certyfikatpolski.pl/o-egzaminie/przykladowe-testy-zbiory-zadan/">Państwowa Komisja · Przykładowe testy ↗</a></details>
 <a class="back" href="about.html#uk">← До огляду</a></article>
-<article lang="ru" id="ru"><header class="guide"><h1>Как исследования повлияли на упражнения</h1><p>Зачем вспоминать слово до подсказки? Почему полезно дважды описать одно фото? Здесь собраны 12 научных работ и примеры упражнений. Учёные изучали методы освоения языка. Эффективность самого приложения в этих работах не проверяли.</p></header>
+<article lang="ru" id="ru"><header class="guide"><h1>Как исследования повлияли на упражнения</h1><p>15 тем, 19 научных работ и материалы Государственной комиссии. Пометка «Наша адаптация» означает, что мы перенесли идею в другое упражнение или сами выбрали формат. Авторы исследований не оценивали приложение.</p></header>
 <details class="topic" open>
-<summary data-index="01">Откуда берутся языковые ловушки?</summary>
+<summary data-index="01"><span>Откуда берутся языковые ловушки?<span class="method direct">В упражнении</span></span></summary>
 <p>В письменных работах украинских студентов исследователи изучали, как родной язык влияет на выбор польских слов. Другая работа посвящена текстам участников экзамена B1 с восточнославянскими родными языками. Похожие слова порой подталкивают к буквальному переводу. У каждого ученика при этом свои трудности.</p>
 <div class="sample" lang="pl">Zadanie domowe ≠ zdanie</div>
 <h2>Попробуй в приложении</h2><p>В «Ловушках» найди слово, меняющее смысл фразы. Zadanie означает «задание», а zdanie — «предложение» или «мнение». После исправления придумай свой пример с каждым словом.</p>
 <h2>Источники</h2><a href="https://repozytorium.uwb.edu.pl/jspui/handle/11320/10152">Czapla · Błędy leksykalne Ukraińców uczących się języka polskiego w Polsce ↗</a><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/11894">Przechodzka &amp; Hudy · Interferencje leksykalne w pracach certyfikatowych B1 ↗</a><a href="https://studialinguistica.uken.krakow.pl/article/view/10574">Manasterska-Wiącek · Typowe błędy językowe w grupie wschodniosłowiańskiej ↗</a></details>
 <details class="topic">
-<summary data-index="02">Как запомнить падеж после глагола?</summary>
+<summary data-index="02"><span>Как запомнить падеж после глагола?<span class="method direct">В упражнении</span></span></summary>
 <p>В текстах украиноязычных студентов исследователи выделили ошибки в выборе формы слова после глагола. Поэтому мы предлагаем запоминать глагол вместе с вопросом и коротким примером.</p>
 <div class="sample" lang="pl">Szukam pracy. Szukam mieszkania.</div>
 <h2>Попробуй в приложении</h2><p>В «Ловушках» сравни «шукаю роботу» и szukam pracy. Задай себе вопрос «czego?». Теперь замени работу на квартиру. Получилось сохранить родительный падеж?</p>
 <h2>Источники</h2><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/31114">Ohorilko · Osobliwości składni rządu w tekstach ukraińskich studentów polonistów ↗</a><a href="https://books.akademicka.pl/publishing/pl/catalog/book/224">Izdebska-Długosz · Błędy gramatyczne w polszczyźnie studentów ukraińskojęzycznych ↗</a></details>
 <details class="topic">
-<summary data-index="03">Зачем отвечать до открытия карточки?</summary>
+<summary data-index="03"><span>Зачем отвечать до открытия карточки?<span class="method direct">В упражнении</span></span></summary>
 <p>В эксперименте со словами суахили и английскими переводами участники, которые продолжали вспоминать выученные слова, через неделю помнили больше тех, кто их только перечитывал. Поэтому стоит упражняться именно во вспоминании.</p>
 <div class="sample" lang="pl">Dziękuję za …</div>
 <h2>Попробуй в приложении</h2><p>В «Карточках» сначала произнеси ответ вслух. Попробуй закончить фразу с благодарностью, затем проверь себя. Один из вариантов — Dziękuję za pomoc.</p>
 <h2>Источники</h2><a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">Karpicke &amp; Roediger · The Critical Importance of Retrieval for Learning ↗</a></details>
 <details class="topic">
-<summary data-index="04">Когда возвращаться к ошибке?</summary>
+<summary data-index="04"><span>Когда возвращаться к ошибке?<span class="method direct">В упражнении</span></span></summary>
 <p>Метаанализ 48 экспериментов по изучению второго языка поддерживает идею распределять занятия во времени. Для слов важно, чтобы после паузы ещё удавалось вспомнить ответ. Единого оптимального расписания для всех эти работы не устанавливают.</p>
 <div class="sample" lang="pl">1 → 3 → 7 → 14</div>
 <h2>Попробуй в приложении</h2><p>В разделе «Мои ошибки» начальные интервалы составляют 1, 3, 7 и 14 дней. Их можно поменять в настройках. Если постоянно забываешь ответ, попробуй сократить паузы.</p>
 <h2>Источники</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a><a href="https://www.cambridge.org/core/product/4D03D1F5169B719D90F14BBE474015F5">Koval · Testing the reminding account of the lag effect in L2 vocabulary learning ↗</a></details>
 <details class="topic">
-<summary data-index="05">Чем полезна вторая попытка?</summary>
+<summary data-index="05"><span>Чем полезна вторая попытка?<span class="method adapted">Наша адаптация</span></span></summary>
 <p>На устных занятиях подсказки, побуждавшие учеников исправить себя, в среднем давали больший эффект, чем повторение учителем правильной фразы. Перенос этого принципа на самостоятельное чтение — наше решение.</p>
 <div class="sample" lang="pl">Które zdanie to potwierdza?</div>
 <h2>Попробуй в приложении</h2><p>При ошибке в чтении вернись к тексту и найди предложение, подтверждающее ответ. Перед следующей попыткой объясни себе, из-за какой детали ты изменил мнение.</p>
 <h2>Источники</h2><a href="https://www.cambridge.org/core/product/4999EE1C8379B2BF026B148EAF373CA1">Lyster &amp; Saito · Oral Feedback in Classroom SLA ↗</a></details>
 <details class="topic">
-<summary data-index="06">Как улучшить сообщение?</summary>
+<summary data-index="06"><span>Как улучшить сообщение?<span class="method adapted">Наша адаптация</span></span></summary>
 <p>Метаанализ 52 исследований показал, что исправление письменных ошибок может надолго повысить точность письма. Самопроверка по содержанию имеет ограничения. Она не выявит всех грамматических ошибок.</p>
 <div class="sample" lang="pl">Czy można przełożyć wizytę na środę?</div>
 <h2>Попробуй в приложении</h2><p>В «Паспорте навыков» объясни, почему нужно перенести визит, попроси об этом и предложи другой день. Сравни обе версии. Через три дня попробуй перенести встречу уже с преподавателем. Печать отражает самооценку.</p>
 <h2>Источники</h2><a href="https://doi.org/10.1177/13621688221147374">Effectiveness of written corrective feedback in developing L2 accuracy ↗</a></details>
 <details class="topic">
-<summary data-index="07">Зачем дважды описывать фотографию?</summary>
+<summary data-index="07"><span>Зачем дважды описывать фотографию?<span class="method direct">В упражнении</span></span></summary>
 <p>В метаанализе повторных устных заданий особенно заметные изменения касались точности и сложности предложений. Результат зависит от задания и паузы между попытками. Само по себе увеличение длины ответа ещё не означает улучшения.</p>
 <div class="sample" lang="pl">Na zdjęciu widzę…  →  W głębi widać…</div>
 <h2>Попробуй в приложении</h2><p>В «Скажи ещё лучше» опиши фото, выбери одно полезное выражение и запиши вторую попытку. Послушай обе. Стало ли понятнее, где именно стоит человек?</p>
 <h2>Источники</h2><a href="https://doi.org/10.1016/j.system.2025.103868">Abdi Tabari, Zhuang &amp; Farahanynia · Task repetition and L2 oral performance ↗</a></details>
 <details class="topic">
-<summary data-index="08">Как научиться слышать разницу?</summary>
+<summary data-index="08"><span>Как научиться слышать разницу?<span class="method adapted">Наша адаптация</span></span></summary>
 <p>В исследовании фонетической тренировки занятия с перерывами помогли сохранить навык лучше одного длинного занятия. Упражнение из приложения с этой польской парой отдельно не проверялось.</p>
 <div class="sample" lang="pl">być / bić</div>
 <h2>Попробуй в приложении</h2><p>В «Услышь разницу» послушай, какое слово прозвучало. Być означает «быть», bić — «бить». Вернись к паре в другой день. Здесь тренируется слух, произношение не оценивается.</p>
 <h2>Источники</h2><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/optimizing-l2-phonetic-learning/1DF617B31C08FE04252E293B83481493">Optimizing L2 phonetic learning · Spaced vs. massed training schedule ↗</a></details>
 <details class="topic">
-<summary data-index="09">Как сверить формат экзамена?</summary>
+<summary data-index="09"><span>Куда поставить короткое слово?<span class="method direct">В упражнении</span></span></summary>
+<p>В польских предложениях украиноязычных студентов исследователи выделили несколько типов ошибок в порядке слов. Даже когда смысл понятен, от места короткого местоимения зависит, насколько естественно звучит фраза.</p>
+<div class="sample" lang="pl">Podoba mi się to miasto.</div>
+<h2>Попробуй в приложении</h2><p>В «Ловушках» сравни начала Mi podoba się… и Podoba mi się… Для нейтрального ответа выбери второе. Замени mi на ci и спроси собеседника о городе.</p>
+<h2>Источники</h2><a href="https://doi.org/10.34768/fp2022a2">Izdebska-Długosz · „Zdejmij okulary różowe!” ↗</a></details>
+<details class="topic">
+<summary data-index="10"><span>Зачем объяснять правило?<span class="method direct">В упражнении</span></span></summary>
+<p>В обзоре 41 исследования английской грамматики прямое объяснение в среднем давало больший эффект, чем обучение без него. В отдельном эксперименте с искусственным языком начинающим было трудно заметить падежные окончания. Польские примеры мы подобрали сами.</p>
+<div class="sample" lang="pl">Widzę nową szkołę. Idę do nowej szkoły.</div>
+<h2>Попробуй в приложении</h2><p>В разделе с правилами найди пример склонения. Сравни szkołę и szkoły и обрати внимание, как меняется прилагательное. Закрой объяснение и повтори с biblioteka.</p>
+<h2>Источники</h2><a href="https://eric.ed.gov/?id=EJ883419">Spada &amp; Tomita · Interactions between Type of Instruction and Type of Language Feature ↗</a><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effect-of-morphological-salience-and-novel-phonology-in-the-initial-stage-of-second-language-learning/82DBA3596AAD367CC09993CD6FBD41D3">Fernández-Santos et al. · Morphological salience and novel phonology ↗</a></details>
+<details class="topic">
+<summary data-index="11"><span>Как использовать слово в новой ситуации?<span class="method adapted">Наша адаптация</span></span></summary>
+<p>В эксперименте с японскими студентами, изучавшими английский, чтение текстов разных жанров и тем помогло позже узнать значения слов. Самостоятельное письмо требует другого навыка. Мы заимствовали идею смены контекста.</p>
+<div class="sample" lang="pl">przełożyć wizytę → przełożyć spotkanie</div>
+<h2>Попробуй в приложении</h2><p>В «Паспорте навыков» перенеси визит к врачу, а позже встречу с преподавателем. Сохрани глагол przełożyć, измени обращение и предложи конкретное время.</p>
+<h2>Источники</h2><a href="https://doi.org/10.1017/S0272263126101818">Oikawa &amp; Uchihara · The effects of contextual diversity on incidental vocabulary learning ↗</a></details>
+<details class="topic">
+<summary data-index="12"><span>Как тренировать диалог с ИИ?<span class="method adapted">Наша адаптация</span></span></summary>
+<p>Исследователи разговорных ботов различают повторение готовой фразы и свободный ответ. Результаты зависят от того, как построен диалог. Это повод попробовать разные ответы, но по такой тренировке нельзя предсказать балл за говорение.</p>
+<div class="sample" lang="pl">Czy mogę zwrócić ten sweter? Ma dziurę.</div>
+<h2>Попробуй в приложении</h2><p>В разделе говорения сыграй роль покупателя. Ответь на вопрос, а затем объясни причину возврата другими словами. По желанию можно подключить ИИ. Без него доступны подготовленные реплики.</p>
+<h2>Источники</h2><a href="https://research.dial.uclouvain.be/entities/publication/29791a54-111b-40eb-bacb-346494980619">Wang et al. · Hype or hope? · EUROCALL 2026 ↗</a><a href="https://doi.org/10.29140/3083-4252-23">AI Chatbots and L2 Speaking Outcomes · CALL 2026 ↗</a></details>
+<details class="topic">
+<summary data-index="13"><span>Как читать карту ошибок?<span class="method adapted">Наша адаптация</span></span></summary>
+<p>В восьминедельном исследовании 20 учеников вели журнал исправлений. Более внимательная работа с обратной связью была связана с большей точностью письма. Наша карта автоматически группирует ошибки по восьми типам. Такую карту в исследовании не проверяли.</p>
+<div class="sample" lang="pl">Szukam pracy. Potrzebuję czasu.</div>
+<h2>Попробуй в приложении</h2><p>Выбери одну повторяющуюся ошибку. Если это форма после глагола, вспомни szukać czego? и составь своё предложение. В следующем тексте проверь именно эту форму.</p>
+<h2>Источники</h2><a href="https://www.sciencedirect.com/science/article/pii/S0346251X24001118">Error logs in the second language classroom · System ↗</a></details>
+<details class="topic">
+<summary data-index="14"><span>Что можно сделать за три минуты?<span class="method adapted">Наша адаптация</span></span></summary>
+<p>Повторение с перерывами помогает запоминать материал. Три минуты мы выбрали для удобства. Исследования не устанавливают такого минимального времени занятия.</p>
+<div class="sample" lang="pl">Wczoraj miałam wizytę. Jutro mam wizytę.</div>
+<h2>Попробуй в приложении</h2><p>На экране «Сегодня» выбери «У меня только 3 минуты». Выполни короткое задание. На следующий день попробуй вспомнить одну фразу без подсказки и поменяй в ней время или день.</p>
+<h2>Источники</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a></details>
+<details class="topic">
+<summary data-index="15"><span>Как сверить формат экзамена?<span class="method official">Официальный ориентир</span></span></summary>
 <p>Государственная комиссия публикует образцы заданий, аудиозаписи и ключи. Они служат ориентиром для формата. Учебные варианты созданы отдельно, приложение независимо от комиссии.</p>
 <div class="sample" lang="pl">B1</div>
 <h2>Попробуй в приложении</h2><p>Пройди симуляцию B1 с таймером. Сопоставь аудирование, чтение, грамматику, письмо и говорение с официальным образцом. Посмотри, какие ответы проверены по ключу, а где ты оцениваешь себя.</p>
 <h2>Источники</h2><a href="https://certyfikatpolski.pl/o-egzaminie/przykladowe-testy-zbiory-zadan/">Państwowa Komisja · Przykładowe testy ↗</a></details>
 <a class="back" href="about.html#ru">← К обзору</a></article>
-<article lang="en" id="en"><header class="guide"><h1>How research shaped the exercises</h1><p>Why recall a word before checking it? Why describe a photo twice? Here are 12 research publications and examples from the app. The researchers studied language learning. These studies did not evaluate the app itself.</p></header>
+<article lang="en" id="en"><header class="guide"><h1>How research shaped the exercises</h1><p>15 topics, 19 research publications and official exam materials. “Our adaptation” marks a change of task or a format we chose ourselves. The studies did not evaluate this app.</p></header>
 <details class="topic" open>
-<summary data-index="01">Why do familiar words trip us up?</summary>
+<summary data-index="01"><span>Why do familiar words trip us up?<span class="method direct">In the exercise</span></span></summary>
 <p>Researchers examined how Ukrainian influenced word choices in written Polish. Another study looked at B1 exam papers by speakers of East Slavic languages. Similar words can invite a literal translation. A pattern in a group does not predict every learner’s mistakes.</p>
 <div class="sample" lang="pl">Zadanie domowe ≠ zdanie</div>
 <h2>Try it in the app</h2><p>In Traps, spot the word that changes the meaning. Zadanie means a task. Zdanie can mean a sentence or an opinion. After correcting the phrase, make up an example with each word.</p>
 <h2>Sources</h2><a href="https://repozytorium.uwb.edu.pl/jspui/handle/11320/10152">Czapla · Błędy leksykalne Ukraińców uczących się języka polskiego w Polsce ↗</a><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/11894">Przechodzka &amp; Hudy · Interferencje leksykalne w pracach certyfikatowych B1 ↗</a><a href="https://studialinguistica.uken.krakow.pl/article/view/10574">Manasterska-Wiącek · Typowe błędy językowe w grupie wschodniosłowiańskiej ↗</a></details>
 <details class="topic">
-<summary data-index="02">Which case follows the verb?</summary>
+<summary data-index="02"><span>Which case follows the verb?<span class="method direct">In the exercise</span></span></summary>
 <p>Analyses of Ukrainian speakers’ writing identified problems with choosing the form of a word after a Polish verb. Our approach is to learn the verb together with its question and a short example.</p>
 <div class="sample" lang="pl">Szukam pracy. Szukam mieszkania.</div>
 <h2>Try it in the app</h2><p>In Traps, compare the Ukrainian шукаю роботу with the Polish szukam pracy. Ask yourself “czego?”. Now switch from looking for work to looking for a flat. Can you keep the genitive ending?</p>
 <h2>Sources</h2><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/31114">Ohorilko · Osobliwości składni rządu w tekstach ukraińskich studentów polonistów ↗</a><a href="https://books.akademicka.pl/publishing/pl/catalog/book/224">Izdebska-Długosz · Błędy gramatyczne w polszczyźnie studentów ukraińskojęzycznych ↗</a></details>
 <details class="topic">
-<summary data-index="03">Why answer before flipping a card?</summary>
+<summary data-index="03"><span>Why answer before flipping a card?<span class="method direct">In the exercise</span></span></summary>
 <p>In an experiment with Swahili words and English translations, learners who continued to retrieve words they had learnt remembered more a week later than those who only reread them. The act of recalling is itself a chance to learn.</p>
 <div class="sample" lang="pl">Dziękuję za …</div>
 <h2>Try it in the app</h2><p>In Cards, say the answer before revealing it. For instance, finish the expression of thanks above, then check. One possibility is Dziękuję za pomoc.</p>
 <h2>Sources</h2><a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">Karpicke &amp; Roediger · The Critical Importance of Retrieval for Learning ↗</a></details>
 <details class="topic">
-<summary data-index="04">When should I revisit a mistake?</summary>
+<summary data-index="04"><span>When should I revisit a mistake?<span class="method direct">In the exercise</span></span></summary>
 <p>A review of 48 experiments in second language learning supports spacing practice over time. For vocabulary, it helps if you can still retrieve the word after the gap. These studies do not establish one best schedule for everyone.</p>
 <div class="sample" lang="pl">1 → 3 → 7 → 14</div>
 <h2>Try it in the app</h2><p>My mistakes starts with gaps of 1, 3, 7 and 14 days. We chose these defaults. If you regularly forget the answer, try a shorter schedule in Settings.</p>
 <h2>Sources</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a><a href="https://www.cambridge.org/core/product/4D03D1F5169B719D90F14BBE474015F5">Koval · Testing the reminding account of the lag effect in L2 vocabulary learning ↗</a></details>
 <details class="topic">
-<summary data-index="05">Why try again after a hint?</summary>
+<summary data-index="05"><span>Why try again after a hint?<span class="method adapted">Our adaptation</span></span></summary>
 <p>In spoken classroom activities, prompts encouraging learners to correct themselves had larger average effects than teachers restating the corrected phrase. Applying this idea to independent reading is our own adaptation.</p>
 <div class="sample" lang="pl">Które zdanie to potwierdza?</div>
 <h2>Try it in the app</h2><p>After a mistake in reading, go back to the passage. Find the sentence that supports your answer. Before trying again, say which detail changed your mind.</p>
 <h2>Sources</h2><a href="https://www.cambridge.org/core/product/4999EE1C8379B2BF026B148EAF373CA1">Lyster &amp; Saito · Oral Feedback in Classroom SLA ↗</a></details>
 <details class="topic">
-<summary data-index="06">How can I improve a message?</summary>
+<summary data-index="06"><span>How can I improve a message?<span class="method adapted">Our adaptation</span></span></summary>
 <p>A meta-analysis of 52 studies found lasting benefits of written corrective feedback for accuracy. Checking your own content is a more limited exercise. It cannot catch every grammatical mistake.</p>
 <div class="sample" lang="pl">Czy można przełożyć wizytę na środę?</div>
 <h2>Try it in the app</h2><p>In Skills passport, explain why you need to move an appointment, ask to reschedule and suggest another day. Compare your two drafts. Three days later, try changing a meeting with a lecturer. The stamp reflects your self-assessment.</p>
 <h2>Sources</h2><a href="https://doi.org/10.1177/13621688221147374">Effectiveness of written corrective feedback in developing L2 accuracy ↗</a></details>
 <details class="topic">
-<summary data-index="07">Why describe a photo twice?</summary>
+<summary data-index="07"><span>Why describe a photo twice?<span class="method direct">In the exercise</span></span></summary>
 <p>A meta-analysis of repeated speaking tasks found particularly noticeable changes in accuracy and sentence complexity. Results varied with the task and the gap between attempts. A longer answer alone need not be a better one.</p>
 <div class="sample" lang="pl">Na zdjęciu widzę…  →  W głębi widać…</div>
 <h2>Try it in the app</h2><p>In Say it better, describe a photo, choose one useful phrase and record another take. Listen to both. Is it clearer now where the person is standing?</p>
 <h2>Sources</h2><a href="https://doi.org/10.1016/j.system.2025.103868">Abdi Tabari, Zhuang &amp; Farahanynia · Task repetition and L2 oral performance ↗</a></details>
 <details class="topic">
-<summary data-index="08">How do I hear the difference?</summary>
+<summary data-index="08"><span>How do I hear the difference?<span class="method adapted">Our adaptation</span></span></summary>
 <p>In a phonetic training study, learners retained more after practice spread over time than after a single concentrated block. The study did not evaluate this specific Polish pair in our app.</p>
 <div class="sample" lang="pl">być / bić</div>
 <h2>Try it in the app</h2><p>Listen for the difference between być (to be) and bić (to hit). Come back to the pair another day. The exercise trains listening and does not score pronunciation.</p>
 <h2>Sources</h2><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/optimizing-l2-phonetic-learning/1DF617B31C08FE04252E293B83481493">Optimizing L2 phonetic learning · Spaced vs. massed training schedule ↗</a></details>
 <details class="topic">
-<summary data-index="09">How can I check the exam format?</summary>
+<summary data-index="09"><span>Where does the short word go?<span class="method direct">In the exercise</span></span></summary>
+<p>A study of Ukrainian speakers’ Polish sentences identified several types of word order errors. Even if the meaning is clear, the position of a short pronoun can affect how natural the sentence sounds.</p>
+<div class="sample" lang="pl">Podoba mi się to miasto.</div>
+<h2>Try it in the app</h2><p>In Traps, compare Mi podoba się… with Podoba mi się… For a neutral statement, choose the second. Replace mi with ci and ask someone how they like the city.</p>
+<h2>Sources</h2><a href="https://doi.org/10.34768/fp2022a2">Izdebska-Długosz · „Zdejmij okulary różowe!” ↗</a></details>
+<details class="topic">
+<summary data-index="10"><span>Why spell out the rule?<span class="method direct">In the exercise</span></span></summary>
+<p>Across 41 studies of English grammar, explicit instruction had larger average effects than implicit instruction. In a separate experiment with an artificial language, beginners struggled to pick up case endings. We chose the Polish examples ourselves.</p>
+<div class="sample" lang="pl">Widzę nową szkołę. Idę do nowej szkoły.</div>
+<h2>Try it in the app</h2><p>Look up a declension example in the grammar rules. Compare szkołę and szkoły and notice how the adjective changes too. Hide the explanation and try again with biblioteka.</p>
+<h2>Sources</h2><a href="https://eric.ed.gov/?id=EJ883419">Spada &amp; Tomita · Interactions between Type of Instruction and Type of Language Feature ↗</a><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effect-of-morphological-salience-and-novel-phonology-in-the-initial-stage-of-second-language-learning/82DBA3596AAD367CC09993CD6FBD41D3">Fernández-Santos et al. · Morphological salience and novel phonology ↗</a></details>
+<details class="topic">
+<summary data-index="11"><span>Can I use the same word in a new situation?<span class="method adapted">Our adaptation</span></span></summary>
+<p>Japanese students learning English who read texts on varied topics and in different genres did better on a later test of word meaning recognition. Writing independently is a different skill. We borrowed the idea of changing the context.</p>
+<div class="sample" lang="pl">przełożyć wizytę → przełożyć spotkanie</div>
+<h2>Try it in the app</h2><p>In Skills passport, reschedule a doctor’s appointment, then a meeting with a lecturer. Keep the verb przełożyć, change the greeting and suggest a specific time.</p>
+<h2>Sources</h2><a href="https://doi.org/10.1017/S0272263126101818">Oikawa &amp; Uchihara · The effects of contextual diversity on incidental vocabulary learning ↗</a></details>
+<details class="topic">
+<summary data-index="12"><span>How can I practise a dialogue with AI?<span class="method adapted">Our adaptation</span></span></summary>
+<p>Researchers studying chatbots distinguish between repeating a set phrase and composing your own response. Outcomes vary with the type of interaction. Try different replies without treating the conversation as a prediction of your exam score.</p>
+<div class="sample" lang="pl">Czy mogę zwrócić ten sweter? Ma dziurę.</div>
+<h2>Try it in the app</h2><p>In speaking practice, play the customer. Respond to the question, then explain the reason for the return in different words. AI is optional. Prepared lines are available without it.</p>
+<h2>Sources</h2><a href="https://research.dial.uclouvain.be/entities/publication/29791a54-111b-40eb-bacb-346494980619">Wang et al. · Hype or hope? · EUROCALL 2026 ↗</a><a href="https://doi.org/10.29140/3083-4252-23">AI Chatbots and L2 Speaking Outcomes · CALL 2026 ↗</a></details>
+<details class="topic">
+<summary data-index="13"><span>How do I use my error map?<span class="method adapted">Our adaptation</span></span></summary>
+<p>In an eight-week study, 20 students kept correction logs. Greater engagement with feedback was associated with more accurate writing. The study did not evaluate our automatic grouping of mistakes into eight categories.</p>
+<div class="sample" lang="pl">Szukam pracy. Potrzebuję czasu.</div>
+<h2>Try it in the app</h2><p>Choose one recurring error. If it involves the form after a verb, recall szukać czego? and write a sentence of your own. Look specifically for that form in your next text.</p>
+<h2>Sources</h2><a href="https://www.sciencedirect.com/science/article/pii/S0346251X24001118">Error logs in the second language classroom · System ↗</a></details>
+<details class="topic">
+<summary data-index="14"><span>What can I do in three minutes?<span class="method adapted">Our adaptation</span></span></summary>
+<p>Spacing practice over time helps retention. We chose three minutes for convenience. The research does not prescribe a minimum session of that length.</p>
+<div class="sample" lang="pl">Wczoraj miałam wizytę. Jutro mam wizytę.</div>
+<h2>Try it in the app</h2><p>On Today, tap “I only have 3 minutes”. Do one short task. Tomorrow, recall one phrase without a hint and change the time or day.</p>
+<h2>Sources</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a></details>
+<details class="topic">
+<summary data-index="15"><span>How can I check the exam format?<span class="method official">Official reference</span></span></summary>
 <p>The State Commission publishes sample papers, recordings and keys. These guide the format. The app has its own practice tasks and is independent of the Commission.</p>
 <div class="sample" lang="pl">B1</div>
 <h2>Try it in the app</h2><p>Try the timed B1 simulation. Compare listening, reading, grammar, writing and speaking with an official sample. Check which answers use a key and which rely on your own assessment.</p>
 <h2>Sources</h2><a href="https://certyfikatpolski.pl/o-egzaminie/przykladowe-testy-zbiory-zadan/">Państwowa Komisja · Przykładowe testy ↗</a></details>
 <a class="back" href="about.html#en">← Back to the overview</a></article>
-<article lang="pl" id="pl"><header class="guide"><h1>Jak badania wpłynęły na ćwiczenia</h1><p>Po co przypominać sobie słowo przed sprawdzeniem odpowiedzi? Dlaczego warto dwa razy opisać zdjęcie? Przedstawiamy 12 publikacji i przykłady ćwiczeń. Autorzy badali naukę języków. Nie oceniali skuteczności samej aplikacji.</p></header>
+<article lang="pl" id="pl"><header class="guide"><h1>Jak badania wpłynęły na ćwiczenia</h1><p>15 tematów, 19 publikacji naukowych i materiały Państwowej Komisji. Oznaczenie „Nasza adaptacja” wskazuje, gdzie zmieniliśmy rodzaj zadania lub sami dobraliśmy formę ćwiczenia. Badania nie oceniały tej aplikacji.</p></header>
 <details class="topic" open>
-<summary data-index="01">Skąd się biorą pułapki językowe?</summary>
+<summary data-index="01"><span>Skąd się biorą pułapki językowe?<span class="method direct">W ćwiczeniu</span></span></summary>
 <p>W pracach pisemnych osób z Ukrainy badano wpływ pierwszego języka na dobór polskich słów. Inna analiza dotyczyła prac egzaminacyjnych na poziomie B1 osób mówiących językami wschodniosłowiańskimi. Podobieństwo słów czasem skłania do dosłownego tłumaczenia. Każda osoba może jednak mieć inne trudności.</p>
 <div class="sample" lang="pl">Zadanie domowe ≠ zdanie</div>
 <h2>Wypróbuj w aplikacji</h2><p>W „Pułapkach” znajdź słowo, które zmienia sens wypowiedzi. Zadanie to coś do wykonania. Zdanie może oznaczać wypowiedzenie lub opinię. Po poprawieniu błędu ułóż własny przykład z każdym słowem.</p>
 <h2>Źródła</h2><a href="https://repozytorium.uwb.edu.pl/jspui/handle/11320/10152">Czapla · Błędy leksykalne Ukraińców uczących się języka polskiego w Polsce ↗</a><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/11894">Przechodzka &amp; Hudy · Interferencje leksykalne w pracach certyfikatowych B1 ↗</a><a href="https://studialinguistica.uken.krakow.pl/article/view/10574">Manasterska-Wiącek · Typowe błędy językowe w grupie wschodniosłowiańskiej ↗</a></details>
 <details class="topic">
-<summary data-index="02">Jak zapamiętać przypadek po czasowniku?</summary>
+<summary data-index="02"><span>Jak zapamiętać przypadek po czasowniku?<span class="method direct">W ćwiczeniu</span></span></summary>
 <p>W pracach studentów ukraińskojęzycznych opisano trudności z doborem formy wyrazu zależnego od czasownika. Dlatego proponujemy uczyć się czasownika razem z pytaniem i krótkim przykładem.</p>
 <div class="sample" lang="pl">Szukam pracy. Szukam mieszkania.</div>
 <h2>Wypróbuj w aplikacji</h2><p>W „Pułapkach” porównaj ukraińskie шукаю роботу z polskim szukam pracy. Zadaj pytanie „czego?”. Teraz wyobraź sobie, że szukasz mieszkania. Czy pamiętasz o dopełniaczu?</p>
 <h2>Źródła</h2><a href="https://czasopisma.uni.lodz.pl/kpc/article/view/31114">Ohorilko · Osobliwości składni rządu w tekstach ukraińskich studentów polonistów ↗</a><a href="https://books.akademicka.pl/publishing/pl/catalog/book/224">Izdebska-Długosz · Błędy gramatyczne w polszczyźnie studentów ukraińskojęzycznych ↗</a></details>
 <details class="topic">
-<summary data-index="03">Dlaczego warto odpowiedzieć przed odwróceniem fiszki?</summary>
+<summary data-index="03"><span>Dlaczego warto odpowiedzieć przed odwróceniem fiszki?<span class="method direct">W ćwiczeniu</span></span></summary>
 <p>W eksperymencie ze słowami w suahili i ich angielskimi odpowiednikami osoby, które nadal przywoływały poznane słowa z pamięci, po tygodniu pamiętały więcej niż te, które jedynie czytały je ponownie. Samo przypominanie sobie słów pomaga w nauce.</p>
 <div class="sample" lang="pl">Dziękuję za …</div>
 <h2>Wypróbuj w aplikacji</h2><p>Przy pracy z fiszkami najpierw powiedz odpowiedź na głos. Dokończ podziękowanie, a potem sprawdź. Jedna z możliwości to Dziękuję za pomoc.</p>
 <h2>Źródła</h2><a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">Karpicke &amp; Roediger · The Critical Importance of Retrieval for Learning ↗</a></details>
 <details class="topic">
-<summary data-index="04">Kiedy wracać do błędów?</summary>
+<summary data-index="04"><span>Kiedy wracać do błędów?<span class="method direct">W ćwiczeniu</span></span></summary>
 <p>Metaanaliza 48 eksperymentów nad nauką drugiego języka przemawia za rozłożeniem ćwiczeń w czasie. Przy nauce słów ważne jest, by po przerwie nadal dało się przywołać odpowiedź. Badania nie wskazują jednego idealnego harmonogramu dla wszystkich.</p>
 <div class="sample" lang="pl">1 → 3 → 7 → 14</div>
 <h2>Wypróbuj w aplikacji</h2><p>W sekcji „Moje błędy” proponujemy odstępy wynoszące 1, 3, 7 i 14 dni. Jeśli często zapominasz odpowiedź, wybierz krótsze odstępy w ustawieniach.</p>
 <h2>Źródła</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a><a href="https://www.cambridge.org/core/product/4D03D1F5169B719D90F14BBE474015F5">Koval · Testing the reminding account of the lag effect in L2 vocabulary learning ↗</a></details>
 <details class="topic">
-<summary data-index="05">Po co druga próba po podpowiedzi?</summary>
+<summary data-index="05"><span>Po co druga próba po podpowiedzi?<span class="method adapted">Nasza adaptacja</span></span></summary>
 <p>Podczas ćwiczeń ustnych w klasie zachęta do samodzielnego poprawienia błędu dawała przeciętnie lepsze efekty niż przeformułowanie wypowiedzi przez nauczyciela. Zastosowanie tej zasady w samodzielnym czytaniu to nasz pomysł.</p>
 <div class="sample" lang="pl">Które zdanie to potwierdza?</div>
 <h2>Wypróbuj w aplikacji</h2><p>Po błędnej odpowiedzi wróć do tekstu. Znajdź zdanie, które uzasadnia wybór. Przed kolejną próbą powiedz, który szczegół zmienił twoją decyzję.</p>
 <h2>Źródła</h2><a href="https://www.cambridge.org/core/product/4999EE1C8379B2BF026B148EAF373CA1">Lyster &amp; Saito · Oral Feedback in Classroom SLA ↗</a></details>
 <details class="topic">
-<summary data-index="06">Jak poprawić wiadomość?</summary>
+<summary data-index="06"><span>Jak poprawić wiadomość?<span class="method adapted">Nasza adaptacja</span></span></summary>
 <p>Metaanaliza 52 badań wykazała trwałe korzyści z pisemnej informacji zwrotnej dotyczącej błędów. Samodzielne sprawdzenie treści ma ograniczony zakres. Nie wychwyci wszystkich błędów gramatycznych.</p>
 <div class="sample" lang="pl">Czy można przełożyć wizytę na środę?</div>
 <h2>Wypróbuj w aplikacji</h2><p>W paszporcie umiejętności wyjaśnij powód zmiany terminu wizyty, poproś o jej przełożenie i zaproponuj inny dzień. Porównaj obie wersje. Po trzech dniach spróbuj przełożyć spotkanie z wykładowcą. Pieczątka odzwierciedla samoocenę.</p>
 <h2>Źródła</h2><a href="https://doi.org/10.1177/13621688221147374">Effectiveness of written corrective feedback in developing L2 accuracy ↗</a></details>
 <details class="topic">
-<summary data-index="07">Dlaczego warto dwa razy opisać zdjęcie?</summary>
+<summary data-index="07"><span>Dlaczego warto dwa razy opisać zdjęcie?<span class="method direct">W ćwiczeniu</span></span></summary>
 <p>Metaanaliza badań nad powtarzaniem zadań ustnych wykazała szczególnie wyraźne zmiany w poprawności i złożoności składniowej wypowiedzi. Wyniki zależały od zadania i przerwy między próbami. Dłuższa odpowiedź nie zawsze jest lepsza.</p>
 <div class="sample" lang="pl">Na zdjęciu widzę…  →  W głębi widać…</div>
 <h2>Wypróbuj w aplikacji</h2><p>Opisz zdjęcie, wybierz jedno przydatne wyrażenie i nagraj drugą próbę. Odsłuchaj obie. Czy teraz łatwiej zrozumieć, gdzie stoi opisywana osoba?</p>
 <h2>Źródła</h2><a href="https://doi.org/10.1016/j.system.2025.103868">Abdi Tabari, Zhuang &amp; Farahanynia · Task repetition and L2 oral performance ↗</a></details>
 <details class="topic">
-<summary data-index="08">Jak usłyszeć różnicę?</summary>
+<summary data-index="08"><span>Jak usłyszeć różnicę?<span class="method adapted">Nasza adaptacja</span></span></summary>
 <p>W badaniu nad treningiem fonetycznym zajęcia rozłożone w czasie dały trwalsze efekty niż trening w jednym bloku. Badacze nie sprawdzali tego konkretnego ćwiczenia z polską parą słów.</p>
 <div class="sample" lang="pl">być / bić</div>
 <h2>Wypróbuj w aplikacji</h2><p>Posłuchaj i zdecyduj, czy słyszysz być, czy bić. Wróć do tej pary innego dnia. Ćwiczenie rozwija słuch i nie ocenia wymowy.</p>
 <h2>Źródła</h2><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/optimizing-l2-phonetic-learning/1DF617B31C08FE04252E293B83481493">Optimizing L2 phonetic learning · Spaced vs. massed training schedule ↗</a></details>
 <details class="topic">
-<summary data-index="09">Jak sprawdzić format egzaminu?</summary>
+<summary data-index="09"><span>Gdzie umieścić krótki zaimek?<span class="method direct">W ćwiczeniu</span></span></summary>
+<p>W analizie polskich zdań studentów ukraińskojęzycznych wyróżniono kilka rodzajów błędów szyku. Nawet jeśli sens pozostaje jasny, pozycja krótkiego zaimka może wpływać na to, czy wypowiedź brzmi naturalnie.</p>
+<div class="sample" lang="pl">Podoba mi się to miasto.</div>
+<h2>Wypróbuj w aplikacji</h2><p>W „Pułapkach” porównaj początki Mi podoba się… i Podoba mi się… W neutralnej wypowiedzi wybierz drugi. Zamień mi na ci i zapytaj rozmówcę, czy podoba mu się miasto.</p>
+<h2>Źródła</h2><a href="https://doi.org/10.34768/fp2022a2">Izdebska-Długosz · „Zdejmij okulary różowe!” ↗</a></details>
+<details class="topic">
+<summary data-index="10"><span>Po co wyjaśniać regułę?<span class="method direct">W ćwiczeniu</span></span></summary>
+<p>W metaanalizie 41 badań nad gramatyką angielską nauczanie eksplicytne dawało przeciętnie lepsze efekty niż nauczanie bez objaśniania reguł. W osobnym eksperymencie z językiem sztucznym początkującym trudno było przyswoić końcówki przypadków. Polskie przykłady dobraliśmy samodzielnie.</p>
+<div class="sample" lang="pl">Widzę nową szkołę. Idę do nowej szkoły.</div>
+<h2>Wypróbuj w aplikacji</h2><p>Wśród reguł gramatycznych znajdź przykład odmiany. Porównaj formy szkołę i szkoły. Zauważ, jak zmienia się przymiotnik. Zakryj objaśnienie i spróbuj z wyrazem biblioteka.</p>
+<h2>Źródła</h2><a href="https://eric.ed.gov/?id=EJ883419">Spada &amp; Tomita · Interactions between Type of Instruction and Type of Language Feature ↗</a><a href="https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effect-of-morphological-salience-and-novel-phonology-in-the-initial-stage-of-second-language-learning/82DBA3596AAD367CC09993CD6FBD41D3">Fernández-Santos et al. · Morphological salience and novel phonology ↗</a></details>
+<details class="topic">
+<summary data-index="11"><span>Jak użyć znanego słowa w nowej sytuacji?<span class="method adapted">Nasza adaptacja</span></span></summary>
+<p>Japońscy studenci uczący się angielskiego lepiej rozpoznawali znaczenia słów w późniejszym teście, gdy czytali teksty zróżnicowane pod względem tematu i gatunku. Samodzielne pisanie wymaga innych umiejętności. Wykorzystaliśmy pomysł zmiany kontekstu.</p>
+<div class="sample" lang="pl">przełożyć wizytę → przełożyć spotkanie</div>
+<h2>Wypróbuj w aplikacji</h2><p>W paszporcie umiejętności przełóż wizytę u lekarza, a później spotkanie z wykładowcą. Zachowaj czasownik przełożyć, zmień formę powitania i zaproponuj konkretną godzinę.</p>
+<h2>Źródła</h2><a href="https://doi.org/10.1017/S0272263126101818">Oikawa &amp; Uchihara · The effects of contextual diversity on incidental vocabulary learning ↗</a></details>
+<details class="topic">
+<summary data-index="12"><span>Jak ćwiczyć dialog z pomocą AI?<span class="method adapted">Nasza adaptacja</span></span></summary>
+<p>Badacze chatbotów odróżniają powtarzanie gotowej frazy od samodzielnego formułowania odpowiedzi. Wyniki zależą od rodzaju interakcji. Wypróbuj różne odpowiedzi, ale nie traktuj rozmowy jako prognozy wyniku egzaminu.</p>
+<div class="sample" lang="pl">Czy mogę zwrócić ten sweter? Ma dziurę.</div>
+<h2>Wypróbuj w aplikacji</h2><p>W ćwiczeniach z mówienia wciel się w rolę klienta. Odpowiedz na pytanie, a potem innymi słowami wyjaśnij powód zwrotu. Możesz włączyć AI. Bez niej masz do dyspozycji przygotowane wcześniej kwestie.</p>
+<h2>Źródła</h2><a href="https://research.dial.uclouvain.be/entities/publication/29791a54-111b-40eb-bacb-346494980619">Wang et al. · Hype or hope? · EUROCALL 2026 ↗</a><a href="https://doi.org/10.29140/3083-4252-23">AI Chatbots and L2 Speaking Outcomes · CALL 2026 ↗</a></details>
+<details class="topic">
+<summary data-index="13"><span>Jak korzystać z mapy błędów?<span class="method adapted">Nasza adaptacja</span></span></summary>
+<p>W ośmiotygodniowym badaniu 20 uczniów prowadziło dzienniki poprawek. Większe zaangażowanie w analizę uwag wiązało się z większą poprawnością tekstów. Nie badano automatycznego podziału na osiem kategorii stosowanego w aplikacji.</p>
+<div class="sample" lang="pl">Szukam pracy. Potrzebuję czasu.</div>
+<h2>Wypróbuj w aplikacji</h2><p>Wybierz jeden powtarzający się błąd. Jeśli dotyczy formy po czasowniku, przypomnij sobie pytanie szukać czego? i ułóż własne zdanie. W następnym tekście sprawdź właśnie tę formę.</p>
+<h2>Źródła</h2><a href="https://www.sciencedirect.com/science/article/pii/S0346251X24001118">Error logs in the second language classroom · System ↗</a></details>
+<details class="topic">
+<summary data-index="14"><span>Co można zrobić w trzy minuty?<span class="method adapted">Nasza adaptacja</span></span></summary>
+<p>Rozłożenie powtórek w czasie pomaga zapamiętywać. Trzy minuty wybraliśmy dla wygody. Badania nie wyznaczają takiego minimum.</p>
+<div class="sample" lang="pl">Wczoraj miałam wizytę. Jutro mam wizytę.</div>
+<h2>Wypróbuj w aplikacji</h2><p>Na ekranie dnia wybierz krótką sesję. Wykonaj jedno zadanie. Jutro przypomnij sobie jedną frazę bez podpowiedzi i zmień w niej godzinę lub dzień.</p>
+<h2>Źródła</h2><a href="https://doi.org/10.1111/lang.12479">Kim &amp; Webb · The Effects of Spaced Practice on Second Language Learning ↗</a></details>
+<details class="topic">
+<summary data-index="15"><span>Jak sprawdzić format egzaminu?<span class="method official">Oficjalny punkt odniesienia</span></span></summary>
 <p>Państwowa Komisja publikuje przykładowe arkusze, nagrania i klucze. Stanowią one punkt odniesienia dla formatu. Aplikacja zawiera własne zadania i jest niezależna od Komisji.</p>
 <div class="sample" lang="pl">B1</div>
 <h2>Wypróbuj w aplikacji</h2><p>Zrób próbny egzamin B1 z limitem czasu. Porównaj z oficjalnym przykładem słuchanie, czytanie, gramatykę, pisanie i mówienie. Sprawdź, gdzie odpowiedzi ocenia się według klucza, a gdzie stosujesz samoocenę.</p>
