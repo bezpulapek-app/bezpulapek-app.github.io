@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dla partnerów · Polski bez pułapek</title>
+<meta name="description" content="Bezpłatna aplikacja do nauki polskiego i przygotowania do egzaminu B1. Zaproszenie do pilotażu z polskim modelem językowym i lektorami języka polskiego jako obcego.">
+<meta name="apple-itunes-app" content="app-id=6844050381">
+<link rel="icon" href="partners/icon.png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#faf9ff;--ink:#1d193c;--soft:#595671;--purple:#5135c5;--line:#dedbed;--panel:#fff;--wash:#efebff}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--purple);text-underline-offset:4px;font-weight:600}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #ec8c0c;outline-offset:4px}
+.wrap{width:min(1120px,90%);margin:auto}
+header,nav,.brand,.links,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:20px 0}
+header a,.button{text-decoration:none}
+header a:hover,.button:hover{text-decoration:underline}
+nav,footer{font-size:15px}
+.brand{font-size:19px;letter-spacing:-.6px;gap:11px;color:inherit;font-weight:750}
+.brand img{width:39px;border-radius:26%}
+.hero,.contact{color:white;background:radial-gradient(ellipse at 87% 110%,#a03d9e,transparent 45%),radial-gradient(ellipse at 82% 25%,#6445de,transparent 55%),#201750}
+.hero{overflow:hidden}
+.grid,.intro,.split{display:grid;align-items:center;gap:6%;grid-template-columns:1.15fr 1fr}
+.grid{min-height:565px}
+.copy{padding:50px 0;z-index:1}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(48px,5vw,71px);margin:18px 0 22px}
+h1 span{display:block;color:#ffdd85}
+h2{font-size:clamp(31px,3.2vw,45px);margin:10px 0 20px}
+h3{font-size:23px;margin:12px 0;letter-spacing:-.025em}
+p+p{margin-top:14px}
+.tag{color:var(--purple);font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.hero .tag,.contact .tag{color:#d8cbff}
+.hero p,.contact p{color:#eee9ff;font-size:19px;max-width:52ch}
+.links{margin-top:28px;gap:18px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 22px;background:#ffe090;color:#261c4b;border-radius:30px;font-weight:700}
+.hero .links>a+a,.contact a{color:white}
+.art{position:relative;width:min(100%,460px);aspect-ratio: .91;justify-self:center}
+.art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.phone{width:45%;position:absolute;left:36%;top:5%;border-radius:16% / 8%;border:5px solid #17141e;box-shadow:0 0 0 1px #cec2d9,0 20px 36px #16073d66;transform:rotate(7deg)}
+.cat{position:absolute;width:49%;bottom:4%;left:0;aspect-ratio:1;overflow:hidden;filter:drop-shadow(0 10px 8px #170e442b)}
+.cat img{width:300%;display:block}
+.bubble{position:absolute;left:1%;top:34%;transform:rotate(-6deg);font-weight:750;color:#362577;background:#fff;padding:.55em 1em;border-radius:19px 19px 4px 19px;font-size:clamp(15px,1.65vw,22px);box-shadow:0 7px 20px #21133b25}
+section.wrap{padding:72px 0}
+.intro,.split{grid-template-columns:1fr 1fr;gap:7%}
+.intro p,.split p,article p,.muted{color:var(--soft)}
+.demo{padding:28px;border-radius:24px;background:var(--wash);border:1px solid var(--line)}
+.demo strong{font-size:25px;display:block;margin:10px 0}
+summary{cursor:pointer;color:var(--purple);font-weight:650;padding:9px 0}
+details[open] summary{margin-bottom:5px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:30px}
+.gallery a{display:block;padding:9% 12%;border-radius:22px;background:var(--wash)}
+.gallery figure:nth-child(2) a{background:#ffeadb}
+.gallery figure:nth-child(3) a{background:#dff3ef}
+.gallery figure:nth-child(4) a{background:#e8eaff}
+.gallery img{width:100%;display:block;border:4px solid #1e1b29;border-radius:16% / 8%;box-shadow:0 7px 13px #30205624}
+figcaption{font-size:15px;margin-top:14px;color:var(--soft)}
+figcaption b{display:block;color:var(--ink);font-size:18px}
+.band{border-block:1px solid var(--line);background:var(--panel)}
+.band .wrap{padding:58px 0}
+table{width:100%;border-collapse:collapse;font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:13px 6px}
+th:first-child{text-align:left}
+tbody th{font-weight:500}
+thead th{color:var(--purple);white-space:nowrap}
+.small{font-size:14px;margin-top:14px}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:32px 0}
+article{border-top:2px solid var(--line);padding-top:16px}
+article b{color:var(--purple);font-size:14px}
+.contact{text-align:center;padding:56px 5%;border-radius:28px;margin-bottom:32px}
+.contact p{margin:0 auto 20px}
+.contact a{font-size:clamp(18px,3.5vw,33px);overflow-wrap:anywhere;color:#ffdf8a}
+footer{padding-bottom:42px}
+@media(prefers-color-scheme:dark){:root{--paper:#141222;--panel:#1b192d;--ink:#f6f2ff;--soft:#c5c0db;--purple:#c2b2ff;--line:#423c5c;--wash:#292242}}
+@media(max-width:850px){.grid{gap:0;min-height:auto}.gallery{grid-template-columns:repeat(2,1fr)}.roles{grid-template-columns:1fr;gap:18px}.intro,.split{grid-template-columns:1fr;gap:30px}section.wrap,.band .wrap{padding:42px 0}nav{gap:14px}}
+@media(max-width:690px){.grid{grid-template-columns:1fr}.copy{padding:38px 0 0}.art{width:min(92%,350px);margin:6px auto 16px}.hero p,.contact p{font-size:17px}.hero .links{font-size:15px;gap:15px}.button{padding:12px 16px}.brand{font-size:17px}header{gap:12px;padding:14px 0}nav{font-size:14px;justify-content:space-between;width:100%}h1{font-size:clamp(38px,9vw,54px)}.demo{padding:20px}.gallery{gap:20px 12px}.gallery a{padding:8%}.gallery img{border-width:3px}figcaption{font-size:14px}figcaption b{font-size:16px}table{font-size:14px}.contact{padding:38px 5%}footer{gap:14px}}
+@media print{header,.art,footer,.links,.gallery,.gallery-title{display:none}.grid,.intro,.split{display:block;min-height:0}.hero,.hero p,.hero .tag,h1 span,.contact,.contact p,.contact a,.contact .tag{background:white;color:black}.copy,section.wrap,.band .wrap,.contact{padding:12px 0}h1{font-size:30px}h2{font-size:22px}body,.hero p,.contact p{font-size:12px}.demo,table,article{break-inside:avoid}.contact a{font-size:18px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="index.html#pl"><img src="partners/icon.png" alt="">Polski bez pułapek</a>
+<nav aria-label="Dla partnerów"><a href="#aplikacja">Aplikacja</a><a href="#bielik">Testy Bielika</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+<main>
+<div class="hero"><div class="wrap grid">
+<div class="copy">
+<div class="tag">Dla partnerów · Edukacja</div>
+<h1>Od pierwszego zdania <span>do egzaminu B1</span></h1>
+<p>Tworzę bezpłatną aplikację na iPhone’a dla osób uczących się polskiego, zwłaszcza tych, które mówią po ukraińsku. Szukam lektorów i partnerów technologicznych do pilotażu z polskim modelem językowym.</p>
+<div class="links"><a class="button" href="#pilot">Poznaj pilotaż <span aria-hidden="true">↓</span></a><a href="https://apps.apple.com/app/id6844050381">Zobacz w App Store ↗</a></div>
+</div>
+<div class="art">
+<svg viewBox="0 0 460 505" aria-hidden="true" fill="none">
+<circle cx="238" cy="248" r="209" fill="#eee7ff" fill-opacity=".08"/>
+<path d="M-22 423 C-58 277 129 383 84 187 S273 25 340 90 S525 167 417 300 S441 445 560 429" stroke="#ded0fc" stroke-width="2" stroke-dasharray="4 9" stroke-linecap="round"/>
+<g fill="#ffda87"><circle cx="92" cy="103" r="7"/><circle cx="416" cy="301" r="7"/><path id="star" d="M0 -16 Q2 -2 14 0 Q2 2 0 16 Q-2 2 -14 0 Q-2 -2 0 -16" transform="translate(408 109)"/><use href="#star" transform="translate(-377 160) scale(1.05)"/><use href="#star" transform="translate(107 312) scale(.74)"/></g>
+</svg>
+<img class="phone" src="partners/plan.png" alt="Plan dnia w ukraińskiej wersji aplikacji. Pierwszy krok to powtórka 12 fiszek.">
+<div class="bubble" aria-hidden="true">Dzień dobry!</div><div class="cat"><img src="partners/kotek.png" alt="Kotek przy klawiaturze, przewodnik po polskich miastach"></div>
+</div></div></div>
+<section class="wrap" id="aplikacja">
+<div class="intro"><div>
+<div class="tag">Jak uczymy</div><h2>Rozumiem po polsku. Jak to napisać?</h2>
+<p>Można dobrze rozumieć rozmowę w przychodni, a potem długo zastanawiać się nad pierwszym zdaniem wiadomości z prośbą o przełożenie wizyty.</p>
+<p>W aplikacji „Polski bez pułapek” można zacząć od jednej frazy, napisać własny tekst i spróbować ponownie. Do trudnej konstrukcji wraca się po kilku dniach w nowej sytuacji.</p>
+<div class="links"><a href="about.html#pl">Metody nauki</a><a href="science.html#pl">Badania i źródła ↗</a></div>
+</div>
+<div class="demo"><div class="tag">Spróbuj · Przykład ćwiczenia</div>
+<strong>„Szukam pracę” czy „szukam pracy”?</strong>
+<p>Po ukraińsku mówimy <i lang="uk">шукаю роботу</i>. Która forma pasuje do polskiego zdania?</p>
+<details><summary>Sprawdź odpowiedź</summary><p><b>Szukam pracy.</b> Po czasowniku „szukać” używamy dopełniacza. Szukam czego? Pracy.</p>
+<details><summary>A jak powiesz to o mieszkaniu?</summary><p>Szukam <b>mieszkania</b>. Ta sama reguła przydaje się w nowej sytuacji.</p></details></details>
+</div></div>
+<div class="gallery-title" style="margin-top:60px"><h2>Jedna aplikacja, 53 miasta</h2>
+<p class="muted">Kotek prowadzi przez Polskę. Po drodze użytkownik poznaje lokalne legendy, zbiera pamiątki i ćwiczy język w codziennych sytuacjach. Na ekranach poniżej widać ukraińską wersję aplikacji. Każdy zrzut można powiększyć.</p></div>
+<div class="gallery">
+<figure><a href="partners/city.png"><img loading="lazy" src="partners/city.png" alt="Lista misji w 53 miastach, od Przemyśla po kolejne przystanki"></a><figcaption><b>Przemyśl</b>Co zrobić, gdy pociąg się spóźnia? Od takiej sytuacji zaczyna się podróż.</figcaption></figure>
+<figure><a href="partners/task.png"><img loading="lazy" src="partners/task.png" alt="Polecenie napisania wiadomości do przychodni"></a><figcaption><b>Pisanie</b>Trzeba wyjaśnić powód zmiany terminu i zaproponować inny dzień.</figcaption></figure>
+<figure><a href="partners/example.png"><img loading="lazy" src="partners/example.png" alt="Komunikat o zmianie peronu i pytanie o informację dla podróżnego"></a><figcaption><b>Słuchanie i mówienie</b>Po wysłuchaniu komunikatu uczeń przekazuje informację własnymi słowami.</figcaption></figure>
+<figure><a href="partners/examlist.png"><img loading="lazy" src="partners/examlist.png" alt="Wybór pełnej symulacji egzaminu B1"></a><figcaption><b>Próbny egzamin B1</b>Pięć części obejmuje słuchanie, czytanie, gramatykę, pisanie i mówienie.</figcaption></figure>
+</div>
+<details style="margin-top:26px"><summary>Pierwsze dane z App Store</summary><p>W zestawieniu App Store Connect z 19 grudnia 2026 r. odnotowano 164 wyświetlenia aplikacji w sklepie, 37 odsłon jej strony i 11 pierwszych pobrań. Na ocenę tego, jak często użytkownicy wracają do nauki, jest jeszcze za wcześnie.</p></details>
+</section>
+<div class="band" id="bielik"><section class="wrap split">
+<div><div class="tag">Polska technologia · Test lokalny</div><h2>Czy można zaufać podpowiedzi Bielika?</h2>
+<p>Obie wersje modelu poprawiły zdanie „Słucham muzykę” na „Słucham muzyki”. Wersja 3.2 podała jednak w ukraińskim wyjaśnieniu niewłaściwy przypadek. Dlatego w pilotażu chcę oddzielić wykrywanie błędów od objaśniania reguł.</p>
+<p>Model wskaże fragment do poprawy. Wyjaśnienie będzie pochodzić z bazy reguł sprawdzonych przez lektora. Przy niepewnej odpowiedzi aplikacja pominie sugestię.</p></div>
+<div>
+<table><caption style="text-align:left;font-weight:700;margin-bottom:14px">Bielik 11B · 645 tych samych zadań na wersję</caption>
+<thead><tr><th scope="col">Wybrane wyniki</th><th scope="col">3.1</th><th scope="col">3.2</th></tr></thead>
+<tbody><tr><th scope="row">Zdania poprawione zgodnie z kluczem</th><td>33/37</td><td>32/37</td></tr>
+<tr><th scope="row">Błędne sugestie w poprawnych zdaniach</th><td>1/300</td><td>1/300</td></tr>
+<tr><th scope="row">Wykryte błędy w listach i krótkich tekstach</th><td>101/144</td><td>112/144</td></tr></tbody></table>
+<p class="muted small">Test własny, grudzień 2026. Wyniki dla zdań po powtórnej weryfikacji zmian. Model błędnie zacytował fragment tekstu w 4 ze 139 prób w wersji 3.1 i w 8 ze 139 w wersji 3.2. Test mierzy zgodność z kluczem. Wpływ na naukę wymaga osobnego badania.</p>
+</div></section></div>
+<section class="wrap" id="pilot">
+<div class="tag">Propozycja współpracy · 3 miesiące</div>
+<h2>Czy po trzech dniach uczeń poradzi sobie sam?</h2>
+<p>Chcę zaprosić do 30 dorosłych osób do dobrowolnego pilotażu. Po jednej wskazówce każdy uczestnik sam poprawi zdanie. Trzy dni później spróbuje użyć tej samej konstrukcji w innym tekście, już bez pomocy.</p>
+<div class="roles">
+<article><b>01 / Dydaktyka</b><h3>Lektorzy i uczelnie</h3><p>Proszę o ocenę 20–30 przykładowych korekt i pomoc w ustaleniu, po czym poznamy, że uczeń potrafi zastosować regułę samodzielnie.</p></article>
+<article><b>02 / Technologia</b><h3>Twórcy modeli i dostawcy chmury</h3><p>Szukam pomocy w wyborze polskiego modelu oraz dostępu do serwerów w Polsce na maksymalnie 3000 zapytań API w całym pilotażu.</p></article>
+<article><b>03 / Uczestnicy</b><h3>Fundacje i szkoły językowe</h3><p>Zapraszam do współpracy przy dotarciu do dorosłych osób uczących się polskiego i zbieraniu ich opinii o przydatności podpowiedzi.</p></article>
+</div>
+<p><b>Po mojej stronie</b> są aplikacja, integracja i raport zbiorczy dla partnerów. Pokażę w nim, ile sugestii było trafnych i ile osób samodzielnie zastosowało regułę po trzech dniach.</p>
+<p class="muted">Przed rozpoczęciem ustalimy zasady ochrony danych. Uczestnicy użyją fikcyjnych danych w ćwiczeniach. Wysłanie tekstu do modelu będzie wymagało zgody. Raport nie będzie zawierał prac uczestników. Nauka bez AI pozostanie dostępna.</p>
+</section>
+<section class="wrap contact" id="kontakt"><div class="tag">Kontakt z autorem</div>
+<h2>Porozmawiajmy o współpracy</h2><p>Nazywam się Maksym Tonkonozhenko. Rozwijam aplikację samodzielnie jako osoba prywatna. Chętnie pokażę pięć przykładowych korekt i omówię zakres pilotażu.</p>
+<a href="mailto:bezpulapek@gmail.com?subject=Polski%20bez%20pu%C5%82apek%20%E2%80%94%20wsp%C3%B3%C5%82praca">bezpulapek@gmail.com</a>
+</section>
+</main>
+<footer class="wrap"><span class="muted">Niezależna pomoc edukacyjna. Aplikacja nie jest oficjalnym produktem Państwowej Komisji.</span><nav aria-label="Więcej"><a href="index.html#pl">Pomoc</a><a href="privacy.html#en" lang="en">Privacy</a></nav></footer>
+</body></html>
